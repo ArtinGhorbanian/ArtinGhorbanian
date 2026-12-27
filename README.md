@@ -4,6 +4,8 @@ Full-stack developer building AI web apps, MVPs and tools that make everyday wor
 
 [Portfolio](https://artinghorbanian.com) · [LinkedIn](https://www.linkedin.com/in/artin-ghorbanian/)
 
+I founded [AIONEX](https://aionex-ai.com/), a software studio in Tehran. [Explore our project demos in English](https://aionex-ai.com/en/projects/) to see how we test ideas with sample data.
+
 ## What I work on
 
 I connect interfaces, APIs and data into usable web applications. My focus is AI integrations, practical prototypes and focused improvements to existing products.
